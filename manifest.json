@@ -1,38 +1,30 @@
 {
-    "version":  "20261212.194921",
-    "generated":  "2026-12-12T19:49:21Z",
+    "version":  "20261212.234516",
+    "generated":  "2026-12-12T22:45:16Z",
     "games":  [
                   {
                       "id":  "beachbuggy",
                       "name":  "Beach Buggy Racing",
-                      "url":  "/offsets/beachbuggy.json",
+                      "url":  "offsets/beachbuggy.json",
                       "sha256":  "6b16a558184a37b38213ce60fd3ee493a4ccfc7bc5f1c329cd1b2242a98832ab",
                       "size":  1729,
-                      "updated":  "2026-12-12T19:49:21Z"
+                      "version":  "1.1.1"
                   },
                   {
                       "id":  "free-fire-max",
                       "name":  "Free Fire MAX",
-                      "url":  "/offsets/free-fire-max.json",
+                      "url":  "offsets/free-fire-max.json",
                       "sha256":  "87a861d438485dfa4267d7a82febd3bb85bd9832fb10894a73a0af765c4bb3d5",
                       "size":  16062,
-                      "updated":  "2026-12-12T19:49:21Z"
-                  },
-                  {
-                      "id":  "freefiremax",
-                      "name":  "Free Fire MAX",
-                      "url":  "/offsets/free-fire-max.json",
-                      "sha256":  "87a861d438485dfa4267d7a82febd3bb85bd9832fb10894a73a0af765c4bb3d5",
-                      "size":  16062,
-                      "updated":  "2026-12-12T19:49:21Z"
+                      "version":  "2026.12.12"
                   },
                   {
                       "id":  "streetchaser",
                       "name":  "Street Chaser",
-                      "url":  "/offsets/streetchaser.json",
+                      "url":  "offsets/streetchaser.json",
                       "sha256":  "1fbbb634e33328e6b01db0427e42784ecf48e44ade55c7ab9b6dcd566e2055f0",
                       "size":  15463,
-                      "updated":  "2026-12-12T19:49:21Z"
+                      "version":  "1.1.0"
                   }
               ]
 }

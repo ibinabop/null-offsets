@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NULL // offsets</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; background: #070a0e; color: #e8eef5;
+         font: 14px/1.5 "Segoe UI", system-ui, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 80px; }
+  h1 { font-size: 20px; letter-spacing: .16em; margin: 0 0 6px; }
+  h1 span { color: #ff3b5c; }
+  p { color: #7a8798; }
+  a { color: #22d3ee; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  table { width: 100%; border-collapse: collapse; margin-top: 22px; }
+  th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid #202936; }
+  th { font-size: 10px; letter-spacing: .14em; color: #7a8798; }
+  code { font: 12px Consolas, monospace; color: #9fb0c3; }
+</style>
+</head>
+<body>
+<main>
+  <h1>NULL <span>//</span> OFFSETS</h1>
+  <p>Static offset payloads. Clients read <a href="manifest.json">manifest.json</a>,
+     verify the SHA-256, then cache the pack. Relative URLs resolve against this site root.</p>
+  <table>
+    <thead><tr><th>GAME</th><th>PACK</th><th>VERSION</th></tr></thead>
+    <tbody>
+      <tr><td>Free Fire MAX</td><td><a href="offsets/free-fire-max.json">offsets/free-fire-max.json</a></td><td><code>2026.12.12</code></td></tr>
+      <tr><td>Beach Buggy Racing</td><td><a href="offsets/beachbuggy.json">offsets/beachbuggy.json</a></td><td><code>1.1.1</code></td></tr>
+      <tr><td>Street Chaser</td><td><a href="offsets/streetchaser.json">offsets/streetchaser.json</a></td><td><code>1.1.0</code></td></tr>
+    </tbody>
+  </table>
+  <p style="margin-top:28px">No tracking, no scripts, no cookies.</p>
+</main>
+</body>
+</html>
