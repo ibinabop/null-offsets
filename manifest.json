@@ -1,6 +1,6 @@
 {
-    "version":  "20261212.234516",
-    "generated":  "2026-12-12T22:45:16Z",
+    "version":  "20261212.235057",
+    "generated":  "2026-12-12T22:50:57Z",
     "games":  [
                   {
                       "id":  "beachbuggy",
@@ -14,16 +14,16 @@
                       "id":  "free-fire-max",
                       "name":  "Free Fire MAX",
                       "url":  "offsets/free-fire-max.json",
-                      "sha256":  "87a861d438485dfa4267d7a82febd3bb85bd9832fb10894a73a0af765c4bb3d5",
-                      "size":  16062,
+                      "sha256":  "142d46827285667d4ef6e68afb253292a0d3e4ae834cdddaecb64357c3b7f6e6",
+                      "size":  15771,
                       "version":  "2026.12.12"
                   },
                   {
                       "id":  "streetchaser",
                       "name":  "Street Chaser",
                       "url":  "offsets/streetchaser.json",
-                      "sha256":  "1fbbb634e33328e6b01db0427e42784ecf48e44ade55c7ab9b6dcd566e2055f0",
-                      "size":  15463,
+                      "sha256":  "9cd92f391220e7c844d95e59dde7d0d518a5498b7c3b597958fe486861cd85db",
+                      "size":  14902,
                       "version":  "1.1.0"
                   }
               ]
