@@ -1,0 +1,25 @@
+{
+  "game": "beachbuggy",
+  "version": "1.1.1",
+  "profile": {
+    "name": "Beach Buggy Racing",
+    "package": "com.vectorunit.purple.googleplay",
+    "module": "libmain.so",
+    "kind": "racer"
+  },
+  "notes": [
+    "wallet: libmain.so + 0x5FEB90 -> wallet object; coins +0x28, gems +0x38 (+19 display bias), tickets +0x90",
+    "local car: modeMgr + 0x50 -> VuCarEntity* array, modeMgr + 0x54 -> count; human car flagged at car + 0x880",
+    "confirmed car fields: ability charge at +0x908 (float), ability flag at +0x90C (byte)",
+    "modeMgr is supplied at runtime (NULL_BB_MODE_MGR or the Settings field) because the scene root is not a fixed libmain offset",
+    "all other C++ Null features in the 95-row list are UI toggles or ADB macros until live-verified"
+  ],
+  "rows": [
+    { "id": "bb_coins", "category": "Economy & Unlocks", "name": "Add Coins (Set Wallet)", "base": "Currency", "offset": "0x28", "kind": "Int32", "defaultInt": 500000, "prompt": true },
+    { "id": "bb_gems", "category": "Economy & Unlocks", "name": "Add Gems (Set Wallet)", "base": "Currency", "offset": "0x38", "kind": "Int32", "defaultInt": 99999, "bias": 19, "prompt": true },
+    { "id": "bb_tickets", "category": "Economy & Unlocks", "name": "Freeze Tickets (6)", "base": "Currency", "offset": "0x90", "kind": "Int32", "defaultInt": 6, "freeze": true, "prompt": true },
+
+    { "id": "bb_instant_cooldown", "category": "Driver & Race", "name": "Instant Skill Cooldown", "base": "LocalCar", "offset": "0x908", "kind": "Float", "defaultFloat": 999.0, "prompt": true },
+    { "id": "bb_ability_flag", "category": "Driver & Race", "name": "Force Ability Active", "base": "LocalCar", "offset": "0x90C", "kind": "Byte", "defaultByte": 1 }
+  ]
+}
